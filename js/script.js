@@ -2,20 +2,20 @@
 (function createParticles() {
   const container = document.getElementById('particles');
   if (!container) return;
-  const colors = ['rgba(37, 99, 235, 0.4)','rgba(56, 189, 248, 0.3)','rgba(29, 78, 216, 0.3)','rgba(14, 165, 233, 0.4)'];
+  const colors = ['rgba(37, 99, 235, 0.4)', 'rgba(56, 189, 248, 0.3)', 'rgba(29, 78, 216, 0.3)', 'rgba(14, 165, 233, 0.4)'];
   for (let i = 0; i < 40; i++) {
     const p = document.createElement('span');
     p.classList.add('particle');
     const size = Math.random() * 10 + 4;
-    const color = colors[Math.floor(Math.random()*colors.length)];
+    const color = colors[Math.floor(Math.random() * colors.length)];
     const isSquare = Math.random() > 0.6;
     const isOutline = Math.random() > 0.5;
-    
-    let style = `width:${size}px;height:${size}px;left:${Math.random()*100}%;animation-duration:${Math.random()*20+12}s;animation-delay:${Math.random()*10}s;`;
+
+    let style = `width:${size}px;height:${size}px;left:${Math.random() * 100}%;animation-duration:${Math.random() * 20 + 12}s;animation-delay:${Math.random() * 10}s;`;
     if (isSquare) style += `border-radius: 3px;`;
     if (isOutline) style += `border: 1px solid ${color}; background: transparent;`;
     else style += `background:${color};`;
-    
+
     p.style.cssText = style;
     container.appendChild(p);
   }
@@ -23,7 +23,7 @@
 
 /* TYPED.JS */
 const typed = new Typed('.multiple-text', {
-  strings: ['Data Pipelines','AI Solutions','ML Systems','Real-Time Streams','Scalable Architectures'],
+  strings: ['Data Pipelines', 'AI Solutions', 'ML Systems', 'Real-Time Streams', 'Scalable Architectures'],
   typeSpeed: 80, backSpeed: 50, backDelay: 1800, loop: true, smartBackspace: true,
 });
 
